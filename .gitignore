@@ -1,0 +1,14 @@
+*.sqlite3
+*.db
+__pycache__
+.env
+config/settings/local.py
+.idea
+# uploaded files (local storage)
+/media
+*.sqlite3-wal
+*.sqlite3-shm
+/.claude
+CLAUDE.md 
+/graphify-out
+/PROJECT.md
